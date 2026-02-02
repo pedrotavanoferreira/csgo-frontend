@@ -28,7 +28,7 @@ function getWeapons() {
       data.forEach(w => {
         result.innerHTML += `
           <div class="weapon">
-            <img src="https://cdn.cloudflare.steamstatic.com/apps/csgo/images/inventory/weapons/${(w.type || "knife").toLowerCase()}.png">
+            <img src="./img/csgo.png">
             <div>
               <b>${w.name}</b><br>
               Tipo: ${w.type}<br>
