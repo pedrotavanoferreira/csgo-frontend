@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>CSGO Weapons CRUD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>🎯 CSGO Weapons Manager</header>
+
+<div class="container">
+
+  <!-- CREATE -->
+  <div class="card">
+    <h2>➕ Criar Arma</h2>
+    <input id="createId" placeholder="ID">
+    <input id="createName" placeholder="Nome">
+    <input id="createType" placeholder="Tipo">
+    <input id="createSkin" placeholder="Skin">
+    <button onclick="createWeapon()">Criar</button>
+  </div>
+
+  <!-- GET -->
+  <div class="card">
+    <h2>🔎 Buscar Armas</h2>
+    <button onclick="getWeapons()">Buscar Todas</button>
+  </div>
+
+  <!-- UPDATE -->
+  <div class="card">
+    <h2>✏️ Alterar Arma</h2>
+    <input id="updateId" placeholder="ID">
+    <input id="updateName" placeholder="Nome">
+    <input id="updateType" placeholder="Tipo">
+    <input id="updateSkin" placeholder="Skin">
+    <button onclick="updateWeapon()">Alterar</button>
+  </div>
+
+  <!-- DELETE -->
+  <div class="card">
+    <h2>🗑️ Deletar Arma</h2>
+    <input id="deleteId" placeholder="ID">
+    <button onclick="deleteWeapon()">Deletar</button>
+  </div>
+
+  <!-- RESULT -->
+  <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
